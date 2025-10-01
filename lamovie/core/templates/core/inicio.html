@@ -1,0 +1,56 @@
+{% extends 'core/base.html' %} 
+{% block contenido %}
+
+<style>
+  .fixed-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+</style>
+
+<div class="container py-5">
+  <h1 class="text-center mb-4">Galería de Películas</h1>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMjAwMDE2MDc0Ml5BMl5BanBnXkFtZTgwNjU0ODgwNzE@._V1_FMjpg_UX463_.jpg" 
+             class="card-img-top fixed-img" alt="pelicula1">
+        <div class="card-body">
+          <h5 class="card-title">Viernes 13</h5>
+          <hr>
+          <h6>Película de terror de 1980 donde un grupo de jóvenes que intenta reabrir un campamento de verano es acechado y asesinado uno por uno por un misterioso asesino.</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMDIxYzI0OGQtZTZmZS00ZDU5LWI0Y2YtNzc5ZTk2NzMwMDM0XkEyXkFqcGc@._V1_FMjpg_UY2330_.jpg" 
+             class="card-img-top fixed-img" alt="Meme 2">
+        <div class="card-body">
+          <h5 class="card-title">El Simio</h5>
+          <hr>
+          <h6>Cuando los gemelos Bill y Hal encuentran el viejo juguete del mono de su padre, comienzan una serie de muertes espantosas...</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMDJmYWI5NDctZjM5Zi00NzJiLTk4YTEtZjFhYTZhMTJiYWEzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" 
+             class="card-img-top fixed-img" alt="Meme 3">
+        <div class="card-body">
+          <h5 class="card-title">Son Como Cauros Chicos</h5>
+          <hr>
+          <h6>Después de la muerte de su entrenador de baloncesto de la escuela secundaria, cinco buenos amigos y ex compañeros de equipo se reúnen para un fin de semana de vacaciones del 4 de julio.</h6>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}
